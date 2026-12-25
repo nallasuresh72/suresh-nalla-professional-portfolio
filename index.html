@@ -1,1 +1,230 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Suresh Nalla | SAP BASIS Consultant</title><meta name="description" content="Professional portfolio of Suresh Nalla, SAP BASIS Consultant."><link rel="stylesheet" href="styles.css"><script src="site-data.js"></script></head><body><header><a class="logo" href="#home">SN<span>.</span></a><nav><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Technical Skills</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav></header><main><section class="hero" id="home"><div class="kicker">SAP BASIS · HANA · S/4HANA · CLOUD</div><h1>Suresh Nalla</h1><h2>SAP BASIS Consultant</h2><p>Keeping enterprise SAP landscapes stable, secure and ready for change through system administration, upgrades, troubleshooting and modern platform operations.</p><div class="actions"><a class="primary" href="#experience">Explore Experience</a><a href="#contact">Get in Touch</a></div><div class="metrics"><div><b id="experienceValue">3+ years</b><span>IT experience</span></div><div><b>500+</b><span>Service requests supported</span></div><div><b>100+</b><span>Incidents handled</span></div></div></section><section id="about"><div class="kicker">PROFILE</div><h2>About</h2><p id="summary"></p></section><section id="experience"><div class="kicker">CAREER</div><h2>Professional Experience</h2><div id="experienceList" class="cards"></div></section><section id="skills"><div class="kicker">CAPABILITIES</div><h2>Technical Skills</h2><div id="skillsList" class="cards"></div></section><section id="projects"><div class="kicker">SELECTED WORK</div><h2>Projects & Technical Work</h2><div class="cards"><article><h3>SAP Upgrade & Maintenance Activities</h3><p>Upgrade and maintenance work involving SUM, Maintenance Planner, support packages, kernel and add-on maintenance across ABAP and Java landscapes.</p></article><article><h3>Enterprise SAP Operations & AMS</h3><p>Monitoring, incident and service-request handling, troubleshooting, system refresh, transport administration and operational support.</p></article><article><h3>HA/DR & Technical Readiness</h3><p>Participation in DR drills, failover validation, backup/recovery activities and post-activity checks.</p></article></div></section><section id="certifications"><div class="kicker">CREDENTIALS</div><h2>Certifications</h2><div id="certList" class="cards"></div></section><section id="resume"><div class="kicker">RESUME</div><h2>Resume</h2><p>For a current copy of my resume, connect through LinkedIn or request it directly.</p><a class="primary" href="https://www.linkedin.com/in/sureshnalla72" target="_blank" rel="noopener">Connect on LinkedIn ↗</a></section><section id="contact"><div class="kicker">CONTACT</div><h2>Let’s Connect</h2><p>For professional opportunities and SAP BASIS discussions.</p><div class="actions"><a class="primary" href="https://www.linkedin.com/in/sureshnalla72" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/nallasuresh72" target="_blank" rel="noopener">GitHub ↗</a><a href="https://sureshnalla.store" target="_blank" rel="noopener">Knowledge Hub ↗</a></div></section></main><footer>© 2026 Suresh Nalla · Professional Portfolio</footer><script>const d=window.siteData;document.getElementById('summary').textContent=d.resume.summary;document.getElementById('experienceList').innerHTML=d.resume.experiences.map(x=>`<article><div class="kicker">${x.period}</div><h3>${x.role} · ${x.company}</h3><p>${x.location}</p><ul>${x.bullets.map(b=>`<li>${b}</li>`).join('')}</ul></article>`).join('');document.getElementById('skillsList').innerHTML=Object.entries(d.skills).map(([k,v])=>`<article><h3>${k}</h3><p>${v.join(' · ')}</p></article>`).join('');document.getElementById('certList').innerHTML=d.certifications.map(x=>`<article><h3>${x.name}</h3><p>${x.issuer} · ${x.code}</p></article>`).join('');</script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Suresh Nalla | SAP BASIS Consultant</title>
+    <meta
+        name="description"
+        content="Professional portfolio of Suresh Nalla, SAP BASIS Consultant."
+    >
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="site-data.js"></script>
+
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1QJ9DF0BB5"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            window.dataLayer.push(arguments);
+        }
+
+        gtag('js', new Date());
+        gtag('config', 'G-1QJ9DF0BB5');
+    </script>
+</head>
+
+<body>
+    <header>
+        <a class="logo" href="#home">SN<span>.</span></a>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#skills">Technical Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#resume">Resume</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="kicker">SAP BASIS · HANA · S/4HANA · CLOUD</div>
+
+            <h1>Suresh Nalla</h1>
+            <h2>SAP BASIS Consultant</h2>
+
+            <p>
+                Keeping enterprise SAP landscapes stable, secure and ready for
+                change through system administration, upgrades, troubleshooting
+                and modern platform operations.
+            </p>
+
+            <div class="actions">
+                <a class="primary" href="#experience">Explore Experience</a>
+                <a href="#contact">Get in Touch</a>
+            </div>
+
+            <div class="metrics">
+                <div>
+                    <b id="experienceValue">3+ years</b>
+                    <span>IT experience</span>
+                </div>
+
+                <div>
+                    <b>500+</b>
+                    <span>Service requests supported</span>
+                </div>
+
+                <div>
+                    <b>100+</b>
+                    <span>Incidents handled</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="kicker">PROFILE</div>
+            <h2>About</h2>
+            <p id="summary"></p>
+        </section>
+
+        <section id="experience">
+            <div class="kicker">CAREER</div>
+            <h2>Professional Experience</h2>
+            <div id="experienceList" class="cards"></div>
+        </section>
+
+        <section id="skills">
+            <div class="kicker">CAPABILITIES</div>
+            <h2>Technical Skills</h2>
+            <div id="skillsList" class="cards"></div>
+        </section>
+
+        <section id="projects">
+            <div class="kicker">SELECTED WORK</div>
+            <h2>Projects &amp; Technical Work</h2>
+
+            <div class="cards">
+                <article>
+                    <h3>SAP Upgrade &amp; Maintenance Activities</h3>
+                    <p>
+                        Upgrade and maintenance work involving SUM, Maintenance
+                        Planner, support packages, kernel and add-on maintenance
+                        across ABAP and Java landscapes.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Enterprise SAP Operations &amp; AMS</h3>
+                    <p>
+                        Monitoring, incident and service-request handling,
+                        troubleshooting, system refresh, transport administration
+                        and operational support.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>HA/DR &amp; Technical Readiness</h3>
+                    <p>
+                        Participation in DR drills, failover validation,
+                        backup/recovery activities and post-activity checks.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section id="certifications">
+            <div class="kicker">CREDENTIALS</div>
+            <h2>Certifications</h2>
+            <div id="certList" class="cards"></div>
+        </section>
+
+        <section id="resume">
+            <div class="kicker">RESUME</div>
+            <h2>Resume</h2>
+
+            <p>
+                For a current copy of my resume, connect through LinkedIn or
+                request it directly.
+            </p>
+
+            <a
+                class="primary"
+                href="https://www.linkedin.com/in/sureshnalla72"
+                target="_blank"
+                rel="noopener"
+            >
+                Connect on LinkedIn ↗
+            </a>
+        </section>
+
+        <section id="contact">
+            <div class="kicker">CONTACT</div>
+            <h2>Let’s Connect</h2>
+
+            <p>For professional opportunities and SAP BASIS discussions.</p>
+
+            <div class="actions">
+                <a
+                    class="primary"
+                    href="https://www.linkedin.com/in/sureshnalla72"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    LinkedIn ↗
+                </a>
+
+                <a
+                    href="https://github.com/nallasuresh72"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    GitHub ↗
+                </a>
+
+                <a
+                    href="https://sureshnalla.store"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    Knowledge Hub ↗
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        © 2026 Suresh Nalla · Professional Portfolio
+    </footer>
+
+    <script>
+        const d = window.siteData;
+
+        document.getElementById('summary').textContent = d.resume.summary;
+
+        document.getElementById('experienceList').innerHTML =
+            d.resume.experiences.map(x => `
+                <article>
+                    <div class="kicker">${x.period}</div>
+                    <h3>${x.role} · ${x.company}</h3>
+                    <p>${x.location}</p>
+                    <ul>
+                        ${x.bullets.map(b => `<li>${b}</li>`).join('')}
+                    </ul>
+                </article>
+            `).join('');
+
+        document.getElementById('skillsList').innerHTML =
+            Object.entries(d.skills).map(([k, v]) => `
+                <article>
+                    <h3>${k}</h3>
+                    <p>${v.join(' · ')}</p>
+                </article>
+            `).join('');
+
+        document.getElementById('certList').innerHTML =
+            d.certifications.map(x => `
+                <article>
+                    <h3>${x.name}</h3>
+                    <p>${x.issuer} · ${x.code}</p>
+                </article>
+            `).join('');
+    </script>
+</body>
+</html>
